@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kafe 9 — Coffee, Shakes &amp; Comfort Food · Dahisar West, Mumbai</title>
+  <meta name="description" content="Kafe 9 is a café in Dahisar West, Mumbai. Slow-brewed coffee, thick shakes, fresh juices, pizza, pasta, sandwiches, Maggi and bun maska.">
+  <meta name="theme-color" content="#07110e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%2307110e'/%3E%3Ccircle cx='32' cy='32' r='21' fill='%23ff7a2f'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='32' font-weight='800' text-anchor='middle' fill='%23ffffff'%3E9%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a class="brand" href="#home" aria-label="Kafe 9 — home">
+      <span class="brand-k">Kafe</span><span class="brand-nine">9</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#bestsellers">Bestsellers</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Visit</a>
+    </nav>
+
+    <a class="btn btn-orange nav-call" href="tel:+918655324616">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a12 12 0 0 0 6 6L15 14l5 2v3a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg>
+      Call us
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero-bg" id="heroBg" aria-hidden="true">
+      <div class="hero-zoom"></div>
+    </div>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="glass-orb orb-1" aria-hidden="true"></div>
+    <div class="glass-orb orb-2" aria-hidden="true"></div>
+
+    <div class="wrap hero-inner">
+      <p class="chip hero-up" style="--up:0">Dahisar West · Mumbai</p>
+
+      <h1 class="hero-title hero-up" style="--up:1">
+        <span class="ht-kafe">Kafe</span>
+        <span class="ht-nine">9</span>
+      </h1>
+
+      <p class="hero-tag hero-up" style="--up:2">Coffee <em>·</em> Shakes <em>·</em> Pizza <em>·</em> Maggi</p>
+
+      <p class="hero-sub hero-up" style="--up:3">Slow-brewed coffee, thick shakes and fresh comfort food in Dahisar West.</p>
+
+      <div class="hero-cta hero-up" style="--up:4">
+        <a class="btn btn-orange" href="#menu">View the menu</a>
+        <a class="btn btn-glass" href="tel:+918655324616">Call to order</a>
+      </div>
+    </div>
+
+    <div class="wrap hero-bottom">
+      <div class="hero-strip glass hero-up" style="--up:5">
+        <div class="strip-item"><strong>11</strong><span>menu sections</span></div>
+        <div class="strip-item"><strong>65</strong><span>dishes &amp; drinks</span></div>
+        <div class="strip-item"><strong>30+</strong><span>hot &amp; cold drinks</span></div>
+        <div class="strip-item"><strong>Daily</strong><span>open · call for hours</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Slow brewed</span><i>✦</i><span>Iced &amp; hot</span><i>✦</i><span>Thick shakes</span><i>✦</i><span>Fresh pizza</span><i>✦</i><span>Hot maggi</span><i>✦</i><span>Bun maska</span><i>✦</i>
+      <span>Slow brewed</span><i>✦</i><span>Iced &amp; hot</span><i>✦</i><span>Thick shakes</span><i>✦</i><span>Fresh pizza</span><i>✦</i><span>Hot maggi</span><i>✦</i><span>Bun maska</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- ============ MENU ============ -->
+  <section class="section menu" id="menu">
+    <div class="menu-bg" aria-hidden="true"></div>
+    <div class="menu-aurora" aria-hidden="true"><span></span><span></span></div>
+    <div class="spotlight" id="spotlight" aria-hidden="true"></div>
+
+    <div class="wrap">
+      <p class="kicker center reveal">The menu</p>
+      <h2 class="display center reveal">Pick your <span class="bubble">mood</span></h2>
+      <p class="menu-note reveal">Pick a section or search for a dish.</p>
+
+      <div class="menu-search reveal">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        <input id="menuSearch" type="search" placeholder="Search — pizza, shake, maggi…" aria-label="Search the menu" autocomplete="off">
+        <button id="searchClear" type="button" aria-label="Clear search" hidden>×</button>
+      </div>
+
+      <div class="tabs-wrap reveal">
+        <div class="tabs" id="tabs" role="tablist" aria-label="Menu sections">
+          <span class="tab-ink" id="tabInk" aria-hidden="true"></span>
+        </div>
+      </div>
+
+      <div class="menu-stage reveal" id="menuStage">
+        <div class="menu-banner" id="menuBanner">
+          <img id="bannerImg" alt="" loading="lazy">
+          <div class="banner-shade" aria-hidden="true"></div>
+          <div class="banner-text">
+            <p class="banner-kicker" id="bannerKicker"></p>
+            <h3 id="bannerTitle"></h3>
+            <p class="banner-count" id="bannerCount"></p>
+          </div>
+        </div>
+        <div class="menu-list" id="menuList" role="tabpanel"></div>
+      </div>
+
+      <p class="menu-foot reveal">Prices are in ₹ and may change. Call <a href="tel:+918655324616">+91 86553 24616</a> to order.</p>
+    </div>
+  </section>
+
+  <!-- ============ BESTSELLERS ============ -->
+  <section class="section best" id="bestsellers">
+    <div class="wrap">
+      <div class="best-head">
+        <div>
+          <p class="kicker reveal">Bestsellers</p>
+          <h2 class="display reveal">Loved at <span class="bubble">Kafe</span> <span class="nine-pop">9</span></h2>
+        </div>
+        <p class="best-note reveal">Tap a card to see the dish.</p>
+      </div>
+
+      <div class="best-grid">
+        <a class="best-card tilt reveal" href="#menu" data-cat="hot" data-dish="cappuccino">
+          <div class="best-img">
+            <img src="assets/img/dishes/cappuccino.jpg" alt="Cappuccino" loading="lazy">
+            <span class="best-price">₹159</span>
+          </div>
+          <h3>Cappuccino</h3>
+          <p>Silky milk, double shot, soft foam.</p>
+        </a>
+        <a class="best-card tilt reveal" href="#menu" data-cat="shakes" data-dish="nutella-no-regrets">
+          <div class="best-img">
+            <img src="assets/img/dishes/nutella-shake.jpg" alt="Nutella No Regrets shake" loading="lazy">
+            <span class="best-price">₹259</span>
+          </div>
+          <h3>Nutella No Regrets</h3>
+          <p>Thick chocolate-hazelnut shake.</p>
+        </a>
+        <a class="best-card tilt reveal" href="#menu" data-cat="combos" data-dish="paneer-thecha-combo">
+          <div class="best-img">
+            <img src="assets/img/dishes/paneer-thecha-combo.jpg" alt="Paneer Thecha Combo" loading="lazy">
+            <span class="best-price">₹249</span>
+          </div>
+          <h3>Paneer Thecha Combo</h3>
+          <p>Paneer thecha, cheese and a fresh juice.</p>
+        </a>
+        <a class="best-card tilt reveal" href="#menu" data-cat="pizza" data-dish="kafe-9-special-pizza">
+          <div class="best-img">
+            <img src="assets/img/dishes/special-pizza.jpg" alt="Kafe 9 Special Pizza" loading="lazy">
+            <span class="best-price">₹349</span>
+          </div>
+          <h3>Kafe 9 Special Pizza</h3>
+          <p>Loaded veggies and extra cheese.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="section gallery" id="gallery">
+    <div class="wrap">
+      <p class="kicker center reveal">Inside Kafe 9</p>
+      <h2 class="display center reveal">Come <span class="bubble">say hi</span></h2>
+
+      <div class="gallery-grid">
+        <figure class="gallery-item reveal">
+          <img src="assets/img/cafe-2.jpg" alt="Seating area at Kafe 9, Dahisar West" loading="lazy">
+          <figcaption><span>Seating</span></figcaption>
+        </figure>
+        <figure class="gallery-item reveal">
+          <img src="assets/img/cafe-3.jpg" alt="The counter at Kafe 9, Dahisar West" loading="lazy">
+          <figcaption><span>The counter</span></figcaption>
+        </figure>
+        <figure class="gallery-item reveal">
+          <img src="assets/img/cafe-4.jpg" alt="Kafe 9 cups stacked on a bamboo wall" loading="lazy">
+          <figcaption><span>Our cups</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VISIT ============ -->
+  <section class="section visit" id="visit">
+    <div class="wrap visit-grid">
+      <div class="visit-info">
+        <p class="kicker reveal">Find us</p>
+        <h2 class="display reveal">Come sit <span class="bubble">a while</span></h2>
+        <p class="lead reveal">Lokmanya Tilak Road, Dahisar West — near Vitthal Mandir.</p>
+
+        <div class="contact glass reveal">
+          <div class="contact-row">
+            <span class="c-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            </span>
+            <div>
+              <p class="c-label">Address</p>
+              <p class="c-value">2, CTS 713 A 713, Nine Square LLP, Ward R/N, Lokmanya Tilak Road, Near Vitthal Mandir, Dahisar West, Mumbai</p>
+            </div>
+          </div>
+          <div class="contact-row">
+            <span class="c-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 4h3l2 5-2.5 1.5a12 12 0 0 0 6 6L15 14l5 2v3a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg>
+            </span>
+            <div>
+              <p class="c-label">Phone</p>
+              <p class="c-value"><a href="tel:+918655324616">+91 86553 24616</a></p>
+            </div>
+          </div>
+          <div class="contact-row">
+            <span class="c-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+            </span>
+            <div>
+              <p class="c-label">Hours</p>
+              <p class="c-value">Open daily · call us for today's hours</p>
+            </div>
+          </div>
+
+          <div class="contact-cta">
+            <a class="btn btn-orange" href="tel:+918655324616">Call to order</a>
+            <a class="btn btn-glass" href="https://www.google.com/maps/search/?api=1&amp;query=Nine+Square+LLP%2C+Lokmanya+Tilak+Road%2C+Near+Vitthal+Mandir%2C+Dahisar+West%2C+Mumbai" target="_blank" rel="noopener">Get directions</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="map glass reveal">
+        <iframe title="Map showing Kafe 9 on Lokmanya Tilak Road, Dahisar West" src="https://maps.google.com/maps?q=Nine%20Square%20LLP%2C%20Lokmanya%20Tilak%20Road%2C%20Near%20Vitthal%20Mandir%2C%20Dahisar%20West%2C%20Mumbai&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#home" aria-label="Kafe 9 — home">
+          <span class="brand-k">Kafe</span><span class="brand-nine">9</span>
+        </a>
+        <p>Coffee, comfort food and good company in Dahisar West.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#menu">Menu</a>
+        <a href="#bestsellers">Bestsellers</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <div class="footer-contact">
+        <a href="tel:+918655324616">+91 86553 24616</a>
+        <p>Lokmanya Tilak Road, Near Vitthal Mandir, Dahisar West, Mumbai</p>
+      </div>
+    </div>
+    <div class="wrap footer-base">
+      <p>© <span id="year">2026</span> Kafe 9. All rights reserved.</p>
+      <p>Dish photos from Unsplash &amp; Openverse.</p>
+    </div>
+  </footer>
+
+  <!-- ============ DISH MODAL ============ -->
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalName">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="document">
+      <button class="modal-close" type="button" data-close aria-label="Close dish details">×</button>
+      <div class="modal-media">
+        <img id="modalImg" alt="">
+      </div>
+      <div class="modal-info">
+        <p class="modal-kicker" id="modalCat"></p>
+        <div class="modal-title-row">
+          <h3 id="modalName"></h3>
+          <span class="diet" id="modalDiet" aria-hidden="true"></span>
+        </div>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-price-row">
+          <span class="modal-price" id="modalPrice"></span>
+          <span class="modal-diet-text" id="modalDietText"></span>
+        </div>
+        <p class="modal-note">Prices may change. Call us to confirm today's specials.</p>
+        <div class="modal-cta">
+          <a class="btn btn-orange" href="tel:+918655324616">Call to order</a>
+          <button class="btn btn-glass" type="button" data-close>Keep browsing</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
